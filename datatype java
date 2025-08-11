@@ -1,0 +1,14 @@
+public class datatype {
+    public static void main(String[] args) {
+        int age = 25; // integer data type
+        float height = 5.9f; // floating-point data type
+        double salary = 50000.50; // double data type
+        char initial = 'M'; // character data type
+        boolean isEmployed = true; // boolean data type
+        byte smallNumber = 100; // byte data type
+        short shortNumber = 30000; // short data type
+        long largeNumber = 100000L; // long data type
+        System.out.println(age + ", " + height + ", " + salary + ", " + initial + ", " + isEmployed + ", " + smallNumber + ", " + shortNumber + ", " + largeNumber);
+    }
+    
+}
